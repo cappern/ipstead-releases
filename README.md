@@ -1,6 +1,6 @@
 # ipstead-releases
 
-Utgivelser av Ipstead. En Ipstead-appliance ser etter nye versjoner her og installerer dem fra Admin › Oppgradering. Du trenger ikke laste ned noe selv.
+Utgivelser av Ipstead, som er i beta (0.x). En Ipstead-appliance ser etter nye versjoner her og installerer dem fra Admin › Oppgradering. Du trenger ikke laste ned noe selv.
 
 Hver [utgivelse](https://github.com/cappern/ipstead-releases/releases) har to filer:
 
